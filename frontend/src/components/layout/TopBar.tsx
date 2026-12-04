@@ -120,7 +120,7 @@ export const TopBar: React.FC<TopBarProps> = ({
             </svg>
           </div>
           <span className="font-sans font-bold text-xs tracking-tight text-textPrimary whitespace-nowrap">
-            KELOMPOK 12 
+            VIXEL
           </span>
           <span className="font-mono text-[10px] text-mutedText bg-subtleBg px-1.5 py-0.5 rounded-sm border border-panelBorder leading-none">
             PENGOLAHAN CITRA 
